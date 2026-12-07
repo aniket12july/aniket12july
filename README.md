@@ -1,6 +1,6 @@
 - 👋 Hi, I'm Aniket Kumar
 - 👀 I'm interested in data analytics and machine learning
-- 🌱 I'm currently learning German (A1)
+- 🌱 I'm currently learning German (A2)
 - 💞️ I'm looking to collaborate on data and ML projects
 - 📫 How to reach me: [www.linkedin.com/in/aniket-k-a50261121/](https://www.linkedin.com/in/aniket-k-a50261121/)
  
