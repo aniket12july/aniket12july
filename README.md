@@ -20,7 +20,7 @@ I turn messy data into answers people can act on. I'm doing my M.Sc. in Web and 
 
 ## Featured projects
 
-### 📊 Brazilian E-commerce Analysis
+### Brazilian E-commerce Analysis
 Where does revenue come from, and why don't customers return?
 
 | 96,478 | 96.88% | 20+ |
@@ -31,7 +31,7 @@ I also found that states with more late deliveries had lower review scores, and 
 
 `MySQL` `Power Query` `Power BI` `DAX`  ·  **[Code](https://github.com/aniket12july/brazilian-ecommerce-analysis)**
 
-### 🧹 CRM Hygiene Agent
+### GTM Hygiene Agent
 An agent that finds duplicate and messy CRM records and writes a report.
 
 | 76 → 50 | 32 of 34 | 27 |
@@ -40,26 +40,16 @@ An agent that finds duplicate and messy CRM records and writes a report.
 
 *Results on synthetic test data.* I don't trust the language model by default: every field is validated, and failed or low-confidence answers go to a person. Across 10 generated datasets I found a case where it still merges two different companies, and I documented it.
 
-`Python` `SQLite` `rapidfuzz` `Claude API` `pytest`  ·  **[Code](https://github.com/aniket12july/gtm-hygiene-agent)**  ·  **[Sample output](https://aniket12july.github.io/gtm-hygiene-agent/)**
+`Python` `SQLite` `rapidfuzz` `Claude API` `pytest`  ·  **[Code](https://github.com/aniket12july/gtm-hygiene-agent)**  ·  **[Output](https://gtm-hygiene-agent-envket6vkleyazzpnoeepd.streamlit.app/)**
 
-### 🔎 RAG Assistant
+### RAG Assistant
 Question answering that shows which sources each answer came from.
 
 - Hybrid search (vector and BM25-style, combined with Reciprocal Rank Fusion) with optional reranking
 - Retrieval measured on 34 questions using Hit@k and MRR
 - FastAPI service with API-key protection, rate limiting, latency metrics and CI
 
-`Python` `FastAPI` `NumPy` `SQLite` `Docker`  ·  **[Code](https://github.com/aniket12july/rag-assistant)**
-
-### 🎣 Spot the Phish
-A quiz where learners tap the red flags in phishing emails.
-
-- A language model writes new scenarios, and the app checks each one before a learner sees it
-- After a tester couldn't find the next button, I added a progress bar and clearer buttons
-
-`React` `JavaScript`  ·  **[Try the quiz](https://aniket12july.github.io/spot-the-phish/)**
-
-<sub>I built the CRM Hygiene Agent and Spot the Phish with AI coding tools, then read the code and tested it myself.</sub>
+`Python` `FastAPI` `NumPy` `SQLite` `Docker`  ·  **[Code](https://github.com/aniket12july/rag-assistant)**  ·  **[Output](https://rag-assistant-zwzc.onrender.com/)**
 
 ---
 
