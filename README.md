@@ -3,12 +3,19 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/aniketkumar12/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:aniket12july@gmail.com"><img src="https://img.shields.io/badge/Email-Write_to_me-0f766e?style=for-the-badge" alt="Email"></a>
+  <a href="https://aniket12july.github.io/aniket-portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit_Website-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
+  </a>
+  <a href="https://www.linkedin.com/in/aniketkumar12/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn">
+  </a>
+  <a href="mailto:aniket12july@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Write_to_me-0f766e?style=for-the-badge" alt="Email">
+  </a>
   <img src="https://img.shields.io/badge/Germany-Open_to_relocate-b45309?style=for-the-badge" alt="Based in Germany, open to relocate">
 </p>
 
-## Hi, I'm Aniket 👋
+## Hi, I'm Aniket 
 
 I turn messy data into answers people can act on. I'm doing my M.Sc. in Web and Data Science at Universität Koblenz, and I'm looking for **working student and internship roles** in data analytics and machine learning.
 
